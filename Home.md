@@ -1,5 +1,4 @@
 # Jocul  vietii
-### Echipa Chupacobras
 _Un joc inspirat din viata reala_
 
 ## Prezentare generala
@@ -7,7 +6,7 @@ Scopul acestui proiect este sa raspunda la cerintele primului proiect de la curs
 
 Jocul se defasoara pe o harta, parea stanga apartinand utilizatorului iar cea dreapta calculatorului. Harta este traversata de mai multe drumuri paralele pe care atat utilizatoru cat si calculatorul pot plasa unitati. Daca se intalnesc pe harta unitatile se vor lupta pana la moarte iar daca ajung la partea adversa ii produc distrugeri bazei acestuia. 
 
-## Echipa
+## Echipa Chupacobras
 * PM  ORGHICI Ioan
 * TL  VOICESCU Sorin
 * DEV CRIVIDENCO Andrei
