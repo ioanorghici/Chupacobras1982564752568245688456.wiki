@@ -15,6 +15,8 @@ Jocul se defasoara pe o harta, parea stanga apartinand utilizatorului iar cea dr
 ## Tehnologii folosite
 Proiectul e dezvoltat in Unity folosind c#.
 
+## Coding guidelines
+Am folosit regulile de codare de aici: [Csharp_Coding_Guidelines](https://wiki.unity3d.com/index.php/Csharp_Coding_Guidelines).
 
 
 
