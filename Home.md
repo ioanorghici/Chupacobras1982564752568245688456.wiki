@@ -16,7 +16,7 @@ Jocul se defasoara pe o harta, parea stanga apartinand utilizatorului iar cea dr
 Proiectul e dezvoltat in Unity folosind c#.
 
 ## Diagrama de sistem
-![](https://github.com/ioanorghici/Chupacobras1982564752568245688456/blob/master/doc/Diagram1.png)
+![](https://github.com/ioanorghici/Chupacobras1982564752568245688456/blob/master/doc/images/Diagram1.png)
 
 ## Coding guidelines
 Am folosit regulile de codare de aici: [Csharp_Coding_Guidelines](https://wiki.unity3d.com/index.php/Csharp_Coding_Guidelines).
